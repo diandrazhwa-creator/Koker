@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at center, #1f1f1f 0%, #000000 100%);
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden; /* لمنع السكرول العرضي تماماً */
+}
+
+.luxury-header {
+    background: rgba(0, 0, 0, 0.8);
+    border-bottom: 2px solid #d4af37;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(212, 175, 55, 0.15);
+}
+
+.luxury-header h1 {
+    color: #d4af37;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.nav-btn {
+    background: transparent;
+    color: #fff;
+    border: 1px solid #d4af37;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.nav-btn.active {
+    background: linear-gradient(135deg, #d4af37, #b8860b);
+    color: #000;
+}
+
+main {
+    flex: 1;
+    padding: 20px 10px; /* تقليل المسافات الجانبية للموبايل */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.glass-panel {
+    background: rgba(25, 25, 25, 0.8);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 15px;
+    padding: 20px 15px;
+    width: 100%;
+    max-width: 500px; /* حد أقصى للشاشات الكبيرة */
+}
+
+.hidden { display: none; }
+
+/* تضبيط العواميد والمدخلات عشان متخرجش بره الشاشة */
+.table-headers, .item-row {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 10px;
+    text-align: center;
+    width: 100%;
+}
+
+.col-name, .i-name { flex: 2; min-width: 0; }
+.col-qty, .i-qty { flex: 1; min-width: 0; }
+.col-price, .i-price { flex: 1; min-width: 0; }
+
+.table-headers span {
+    color: #d4af37;
+    font-weight: bold;
+    font-size: 0.9rem;
+    border-bottom: 1px dashed #444;
+    padding-bottom: 5px;
+}
+
+.item-row input {
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid #333;
+    color: #fff;
+    padding: 10px 5px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 0.9rem;
+    width: 100%;
+}
+
+.item-row input:focus {
+    border-color: #d4af37;
+    outline: none;
+}
+
+.gold-btn-outline {
+    background: transparent;
+    color: #d4af37;
+    border: 1px dashed #d4af37;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 5px;
+    font-size: 0.9rem;
+    width: 100%;
+}
+
+.total-section {
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(0,0,0,0.8);
+    padding: 15px;
+    border-radius: 10px;
+    border-right: 3px solid #d4af37;
+}
+
+.total-section label {
+    color: #d4af37;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.total-section input {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-align: left;
+    width: 60%;
+}
+
+.submit-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #d4af37, #b8860b);
+    color: #000;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.section-title {
+    color: #d4af37;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+}
+
+.history-card {
+    background: rgba(10, 10, 10, 0.8);
+    border-right: 3px solid #d4af37;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.history-id { color: #aaa; font-size: 0.9rem;}
+.history-total { color: #d4af37; font-weight: bold; font-size: 1.2rem; }
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #050505;
+    border-top: 1px solid #222;
+}
+
+.developer-credit {
+    color: #d4af37;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
